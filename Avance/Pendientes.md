@@ -1,0 +1,24 @@
+---
+tipo: avance
+actualizado: "2026-12-04"
+---
+Lo que falta, según los registros de `Avance/`. Escrito por Claude; se actualiza en cada sesión.
+
+## Decide Noe
+
+- Aprobar o cambiar el constructo central propuesto el [[2026-12-02]].
+- Confirmar con la maestra el recorte del alcance y la validez de contenido con jueces expertos.
+- Confirmar si las fuentes del marco deben coincidir con las de la revisión bibliográfica entregada antes.
+
+## Revisar antes de citar
+
+- La referencia de la ley con la guía de la UDLAP: [[congreso2023ley]].
+- El año de [[ortiz2024should]]: el PDF dice 2023 y Crossref dice 2024.
+- Reemplazar el PDF de [[mercadogarcia2026gestion]] por el original de la revista.
+- Conseguir el original de Kotey y Slade (2005) por la biblioteca de la UDLAP: hoy solo lo tenemos citado en [[vanlancker2022hrm]].
+
+## Siguiente trabajo
+
+- La ficha de [[parker2024smart]], que cubre el hueco de la definición de puesto.
+- Cuatro fuentes arbitradas más para llegar al mínimo de 15.
+- Una fuente arbitrada sobre validez de contenido con jueces expertos.

@@ -44,6 +44,7 @@ El repo es público. Los participantes (dueños, empleados, candidatos) nunca se
 | idea | `Ideas/` | la afirmación, corta | Una sola afirmación, conectable |
 | diario | `Diario/` | `AAAA-MM-DD` | Bitácora libre del día |
 | podcast | `Podcasts/` | el título que le dio NotebookLM | Un podcast ya escuchado: su pregunta, sus fuentes, su audio y las notas de Noe |
+| avance | `Avance/` | `AAAA-MM-DD`, más `Pendientes` | Registro de trabajo escrito por Claude: qué se hizo, qué decidió Noe y qué falta. No son notas de Noe y no necesita `referencias` |
 
 Las plantillas están en `_plantillas/`. La nota de fuente sigue los encabezados de la skill `ficha-de-lectura`; no se cambian, para poder comparar fichas.
 
