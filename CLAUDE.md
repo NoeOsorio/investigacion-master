@@ -117,12 +117,13 @@ Noe estudia en la UDLAP. Su guía (Centro de Escritura, https://www.udlap.mx/cen
 
 ## Un solo documento que crece (decisión de Noe, 2026-12-04)
 
-Todo lo que se entrega en el curso es una versión nueva del mismo documento, y la última versión es el trabajo final.
+Todo lo que se entrega en el curso sale del mismo documento, y su última versión es el trabajo final. Viven en la carpeta de Drive de Prácticas de Campo I.
 
-- **El documento maestro** vive en Essay Studio: «Contratación inteligente para pequeños negocios». Antes de cada cambio grande se guarda una versión con `create_version`. El primer borrador de Noe, «Marco Teorico», queda aparte con sus correcciones.
-- **Cada entrega** se exporta a Word como «Contratación inteligente para pequeños negocios, versión N.docx» en la carpeta de Drive de Prácticas de Campo I, con el formato de la guía de la UDLAP.
-- **Sin portada.** El documento empieza con el título del trabajo, centrado.
-- **Una sola lista de Referencias, al final, que se acumula.** Cada fuente nueva se agrega a esa lista en APA 7, en orden alfabético. Nunca se borra una referencia que el texto siga citando.
+- **El documento maestro lo escribe solo Noe:** el Google Doc «Contratación inteligente para pequeños negocios» (https://docs.google.com/document/d/199GjTM5qWseHm0qb-eyY_7h2NDukV1WseRq4ObcWDtY/edit). Ya trae los estilos APA de la guía de la UDLAP: Texto normal (Times New Roman 12, doble espacio, sangría de 1.27 cm), Título, Encabezados 1 a 3 (los niveles APA) y Subtítulo, que es el estilo para cada referencia (sangría francesa); márgenes de 2.5 cm y 3 cm a la izquierda, y número de página arriba a la derecha. Claude nunca escribe en él.
+- **Claude prepara cada sección por separado** en la carpeta «Borradores por sección», como un Google Doc con formato APA y sus referencias («Marco teórico, borrador 1»). Noe lo revisa y lo pasa a limpio con su mano al maestro. La sección también vive en Essay Studio para corregirla.
+- **Sin portada.**
+- **Una sola lista de Referencias al final del maestro, que se acumula.** Cada borrador trae sus referencias en APA 7 para que Noe las agregue en orden alfabético. Nunca se borra una referencia que el texto siga citando.
+- **Para entregar,** Noe descarga el maestro como Word desde Google Docs.
 
 ## Respaldo
 
