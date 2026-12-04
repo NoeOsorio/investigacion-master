@@ -6,7 +6,8 @@ Lo que falta, según los registros de `Avance/`. Escrito por Claude; se actualiz
 
 ## Decide Noe
 
-- Aprobar o cambiar el constructo central propuesto el [[2026-12-02]].
+- Decidir la delimitación a puestos de baja especialidad en comercio y servicios.
+- Portada en la entrega de Método y evaluación: la tarea la pide.
 - Confirmar con la maestra el recorte del alcance y la validez de contenido con jueces expertos.
 - Confirmar si las fuentes del marco deben coincidir con las de la revisión bibliográfica entregada antes.
 
