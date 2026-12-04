@@ -20,6 +20,10 @@ Lo que falta, según los registros de `Avance/`. Escrito por Claude; se actualiz
 
 ## Siguiente trabajo
 
+- Notas de fuente para Aragón Borja (2004), Reidl-Martínez (2013) y Hernández-Sampieri et al. (2014), que ya se citan en «Método y evaluación, borrador 1».
+- Citas de Hernández-Sampieri y Mendoza (2018) para el diseño, el muestreo y la validez de contenido: hacen falta las páginas, porque el libro está en ProQuest.
+- La referencia vigente de la ley de protección de datos personales en posesión de los particulares.
+
 - La ficha de [[parker2024smart]], que cubre el hueco de la definición de puesto.
 - Cuatro fuentes arbitradas más para llegar al mínimo de 15.
 - Una fuente arbitrada sobre validez de contenido con jueces expertos.
