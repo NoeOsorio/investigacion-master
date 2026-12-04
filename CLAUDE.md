@@ -126,6 +126,13 @@ Todo lo que se entrega en el curso sale del mismo documento, y su última versi�
 - **Una sola lista de Referencias al final del maestro, que se acumula.** Cada borrador trae sus referencias en APA 7 para que Noe las agregue en orden alfabético. Nunca se borra una referencia que el texto siga citando.
 - **Para entregar,** Noe descarga el maestro como Word desde Google Docs.
 
+## Nada llega a un borrador sin revisores (decisión de Noe, 2026-12-04)
+
+- **Todo texto del trabajo** (marco teórico, método, diagnóstico, instrumentos o cualquier sección) pasa por revisores independientes antes de escribirse en un borrador de Google Docs o en Essay Studio, y antes de decirle a Noe que algo está listo. Quien escribió el texto no cuenta como revisor.
+- **Cómo:** la skill `revision-con-revisores` (en `.claude/skills/`). Lanza cuatro revisores en paralelo, uno por lente (coherencia con las decisiones, fidelidad a las fuentes contra los PDF, escritura sin AI slop, formato APA y UDLAP), y una segunda pasada sobre el texto corregido.
+- **Para escribir una sección,** la skill `borrador-de-seccion`, con las reglas de redacción del trabajo y los pasos para publicar en Google Docs con los estilos APA del maestro.
+- Lo que cambie el contenido o el alcance se le consulta a Noe antes de publicar. Cada revisión se registra en `Avance/`.
+
 ## Respaldo
 
 - Git con repo **público** en GitHub (investigación open source): `NoeOsorio/investigacion-master`. Los PDF no entran al repo (`.gitignore`): viven en Google Drive (ver «Fuentes y PDF»), por tamaño y por derechos de autor.
