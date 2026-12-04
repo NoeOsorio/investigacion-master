@@ -1,11 +1,11 @@
 ---
 tipo: fuente
 citekey: reyesflores2019contrato
-pdf:
-ia: sin revisar
-origen: "sin PDF"
+pdf: "[[PDFs/reyesflores2019contrato.pdf]]"
+ia: sin restricción
+origen: "sitio de la revista (Contaduría y Administración, UNAM), acceso abierto"
 arbitraje: "arbitrada"
-version: "sin PDF"
+version: "publicada"
 autores: ["Reyes Flores, Griselda", "Maynez-Guaderrama, Aurora Irma", "Cavazos Arroyo, Judith", "Hernández Gómez, Jesús Andrés"]
 año: 2019
 titulo: "Contrato psicológico, agotamiento y cinismo del empleado: su efecto en la rotación del personal operativo en la frontera norte mexicana"
@@ -16,9 +16,9 @@ uso: [metodología]
 cita_a: []
 usada_en: []
 ---
-**Referencia:** Reyes Flores, G., Maynez-Guaderrama, A. I., Cavazos Arroyo, J. y Hernández Gómez, J. A. (2019). Contrato psicológico, agotamiento y cinismo del empleado: su efecto en la rotación del personal operativo en la frontera norte mexicana. *Contaduría y Administración, 64*(2), 91–[verificar]. https://doi.org/10.22201/fca.24488410e.2018.1133
+**Referencia:** Reyes Flores, G., Maynez-Guaderrama, A. I., Cavazos Arroyo, J. y Hernández Gómez, J. A. (2019). Contrato psicológico, agotamiento y cinismo del empleado: su efecto en la rotación del personal operativo en la frontera norte mexicana. *Contaduría y Administración, 64*(2), 1–19. https://doi.org/10.22201/fca.24488410e.2018.1133
 
-*Datos verificados en Crossref (2026-12-04). Publicado en línea el 23 de octubre de 2018, número de 2019. Crossref solo da la página inicial (91): la final se toma del PDF. Licencia CC BY-NC-SA 4.0. Revista de la UNAM con arbitraje doble ciego, en Scopus (desde 2014), SciELO y Redalyc. Todavía no hay PDF.*
+*Datos verificados en Crossref (2026-12-04). Publicado en línea el 23 de octubre de 2018, número de 2019. Diferencia: Crossref da página inicial 91, pero el encabezado del PDF dice 1–19; gana el encabezado. Licencia CC BY-NC-SA 4.0. PDF de la revista, descargado por Noe el 2026-12-04; sin aviso que prohíba el uso con IA. Revista de la UNAM con arbitraje doble ciego, en Scopus (desde 2014), SciELO y Redalyc.*
 
 *Antigüedad: pasa el límite de cinco años, así que no cuenta como fuente teórica. Está aquí solo como instrumento, porque en clase se dijo que las escalas no caducan mientras sigan siendo válidas: [[2026-11-27]].*
 
