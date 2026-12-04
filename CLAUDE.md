@@ -115,6 +115,15 @@ Noe estudia en la UDLAP. Su guía (Centro de Escritura, https://www.udlap.mx/cen
 - **Terminología (decisión de Noe, 2026-11-27):** el objeto de estudio son las micro y pequeñas empresas, sin medianas. En el texto se definen una vez como «micro y pequeñas empresas (en adelante, mypes)» y después se escribe siempre «mypes». Para lo que encontró una fuente que estudió también medianas se escribe «pymes», que es lo que estudió. Citas de tres o más autores con «et al.».
 - Las referencias se escriben en APA 7, edición en español: «y» entre autores, «s.f.», «Recuperado el … de», «Artículo N».
 
+## Un solo documento que crece (decisión de Noe, 2026-12-04)
+
+Todo lo que se entrega en el curso es una versión nueva del mismo documento, y la última versión es el trabajo final.
+
+- **El documento maestro** vive en Essay Studio: «Contratación inteligente para pequeños negocios». Antes de cada cambio grande se guarda una versión con `create_version`. El primer borrador de Noe, «Marco Teorico», queda aparte con sus correcciones.
+- **Cada entrega** se exporta a Word como «Contratación inteligente para pequeños negocios, versión N.docx» en la carpeta de Drive de Prácticas de Campo I, con el formato de la guía de la UDLAP.
+- **Sin portada.** El documento empieza con el título del trabajo, centrado.
+- **Una sola lista de Referencias, al final, que se acumula.** Cada fuente nueva se agrega a esa lista en APA 7, en orden alfabético. Nunca se borra una referencia que el texto siga citando.
+
 ## Respaldo
 
 - Git con repo **público** en GitHub (investigación open source): `NoeOsorio/investigacion-master`. Los PDF no entran al repo (`.gitignore`): viven en Google Drive (ver «Fuentes y PDF»), por tamaño y por derechos de autor.
