@@ -10,13 +10,14 @@ Antes de tocar Google Docs, carga la skill `anthropic-skills:google-workspace` y
 | Carpeta «Borradores por sección» | `1yB6NIBBydLa-DWAD-9Jr1U22K9lG_-cc` |
 | Documento maestro (solo Noe, nunca escribir) | `199GjTM5qWseHm0qb-eyY_7h2NDukV1WseRq4ObcWDtY` |
 | «Marco teórico, borrador 1» | `15_6qEoqQRHuGau_4apwHWvZxqYm_P0W-nOb38TsxOSI` |
+| «Método y evaluación, borrador 1» | `1cUFzIiliNYGwsfvoJdseNj-vtXvLm4196AtuBgkBDsE` |
 | Ensayo en Essay Studio del marco teórico | `e1c46e3f-0064-4e11-8a45-ce01401c7e0d` |
 
 Si aparece un borrador o un ensayo nuevo, agrégalo a esta tabla.
 
 ## Crear un borrador nuevo
 
-- Comprueba con Drive `read_file_content` que el maestro siga vacío. Si está vacío, cópialo con Drive `copy_file` a la carpeta «Borradores por sección», con el nombre «<Sección>, borrador 1». La copia trae los estilos APA (Texto normal, Título, Encabezados 1 a 3 y Subtítulo), los márgenes y el número de página.
+- El maestro ya tiene texto de Noe: nunca lo copies. Copia un borrador que ya tenga los estilos APA (por ejemplo «Marco teórico, borrador 1») y vacía su cuerpo antes de escribir. Si el maestro estuviera vacío, también podrías copiarlo con Drive `copy_file` a la carpeta «Borradores por sección», con el nombre «<Sección>, borrador 1». La copia trae los estilos APA (Texto normal, Título, Encabezados 1 a 3 y Subtítulo), los márgenes y el número de página.
 - Si el maestro ya tiene texto de Noe, no lo copies: crea el documento subiendo la plantilla vacía `assets/plantilla-apa.docx` de esta skill con Drive `create_file` (`contentMimeType` de Word, `base64Content`) en la misma carpeta. Al convertirse, conserva los estilos.
 
 ## Escribir el texto
@@ -33,6 +34,12 @@ Prepara las peticiones con un script a partir de un JSON con las secciones y las
   - `SUBTITLE`: cada referencia, con `indentStart` en 36 y `indentFirstLine` en 0 (sangría francesa).
 - `updateTextStyle` con `italic: true` en el nombre de la revista y el volumen de cada referencia.
 - Manda todo en un solo `update_doc` con `writeControl.requiredRevisionId` tomado de un `read_doc` hecho justo antes.
+
+## Tablas
+
+- Escribe un marcador de una línea (`[[T1]]`) donde va cada tabla e inserta las tablas con `docs_index.py new-table --at <endIndex - 1 del marcador>`, de la última a la primera en una sola petición.
+- Google no deja borrar el párrafo que queda justo antes de una tabla. Para quitar el marcador, borra desde el salto de línea del título de la tabla hasta el final del texto del marcador: el título se une al párrafo del marcador. Antes, pon `keepWithNext` en el párrafo del marcador.
+- Formato APA: con `updateTableCellStyle`, todos los bordes en 0 y luego 1 pt arriba y abajo del encabezado y abajo de la última fila. Interlineado sencillo dentro de la tabla. Ajusta el ancho de las columnas con `updateTableColumnProperties`.
 
 ## Comprobar
 

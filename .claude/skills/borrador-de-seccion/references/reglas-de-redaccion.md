@@ -44,6 +44,11 @@ Salen de `CLAUDE.md`, de las reglas globales de Noe y de lo que encontraron los 
 
 ## Formato APA 7 y UDLAP
 
+- Comillas dobles ("…") en todo el trabajo, decisión de Noe del 2026-12-04. Nunca angulares.
+- Coeficientes que no pasan de 1 (alfa, KR-20, correlaciones) sin cero inicial: .70, no 0.70.
+- Tablas: número en negrita ("Tabla 1"), título en cursiva en la línea siguiente, solo líneas horizontales (arriba y abajo del encabezado y al final) y nota que empieza con "Nota." en cursiva. En un anexo, la tabla lleva la letra del anexo ("Tabla B1").
+- Anexos: cada uno en página nueva, con el rótulo ("Anexo A") y el título centrados y en negrita en dos líneas; se rotulan en el orden en que el texto los menciona.
+
 - Dos autores con «y»; tres o más con «et al.».
 - Cita textual de menos de 40 palabras entre comillas con página; de 40 o más, en bloque.
 - Referencias en orden alfabético estricto, cursiva en revista y volumen, «Artículo N» cuando no hay páginas, DOI como URL, «s.f.», «Recuperado el … de».
