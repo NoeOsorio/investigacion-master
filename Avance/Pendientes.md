@@ -6,6 +6,8 @@ Lo que falta, según los registros de `Avance/`. Las tareas con fecha están en 
 
 ## Decide Noe
 
+- Elegir la teoría de la solución a partir de [[Evidencia para la solución]].
+- Si se aceptan estudios de hasta diez años para la solución.
 - Confirmar si ya se hicieron el foro del video (publicarlo, dos comentarios y réplicas) y la tarea de 20 referencias: en Linear siguen abiertos.
 - Si el taller agrega el paso de contarle al candidato lo difícil del puesto ([[capitano2024if]]).
 - Aprobar o cambiar la propuesta de contenido del taller y la app (ver [[2026-12-10]]).
