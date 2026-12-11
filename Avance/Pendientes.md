@@ -6,6 +6,8 @@ Lo que falta, según los registros de `Avance/`. Escrito por Claude; se actualiz
 
 ## Decide Noe
 
+- Si el Word de la entrega 3.1 lleva portada e índice, como pide la consigna.
+- Aprobar la nueva redacción de la definición del constructo y el párrafo de antecedentes sobre [[mercadogarcia2026gestion]].
 - Confirmar que se adopta el diagnóstico teórico que propuso la maestra el 2026-12-04, en lugar del diagnóstico en dos tiempos (ver [[2026-12-10]]).
 - Confirmar cuándo termina Prácticas de Campo II: en clase se dijo marzo el 4 de diciembre y mayo el 27 de noviembre.
 - Borrar los borradores marcados como "formato anterior, se puede borrar" en «Borradores por sección».
@@ -22,7 +24,7 @@ Lo que falta, según los registros de `Avance/`. Escrito por Claude; se actualiz
 
 ## Siguiente trabajo
 
-- Entrega 3.1, plan de intervención: herramienta de medición, propuesta y cronograma de diez semanas. Versión corregida el 2026-12-16.
+- Entrega 3.1: avance completo según la consigna (ver [[2026-12-10]]), con la propuesta y el cronograma de diez semanas dentro del método. Versión corregida el 2026-12-16.
 - Rehacer «Método y evaluación» según la clase del 4 de diciembre (ver [[2026-12-10]]).
 
 - Notas de fuente para Aragón Borja (2004), Reidl-Martínez (2013) y Hernández-Sampieri et al. (2014), que ya se citan en «Método y evaluación, borrador 1».
