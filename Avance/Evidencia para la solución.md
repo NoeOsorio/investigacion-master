@@ -76,3 +76,5 @@ La hizo un agente que no vio esta lista ni la preferencia de Claude. Leyó secci
 **Cuidado:** el estudio de Culiacán aparece casi igual en dos revistas (2023 y 2024). No usarlo.
 
 **Su recomendación de formato:** taller presencial en grupo pequeño con una vacante real, acompañamiento hasta pasar los seis meses y app solo como apoyo. El borrador 1 dice taller en línea y diez semanas.
+
+**Dato comprobado en el tabulado del INEGI:** 705,963 de 4,057,719 microempresas (17.4 %) dicen que encontrar a la gente adecuada es uno de sus problemas para crecer (ENAPROCE 2018, microempresas, cuadro 64): https://www.inegi.org.mx/contenidos/programas/enaproce/2018/tabulados/micro_ENAPROCE18.xlsx. Falta agregarlo al diagnóstico del borrador: la Tabla 3 no lo menciona.
