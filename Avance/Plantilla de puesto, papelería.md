@@ -16,7 +16,7 @@ Ocho anuncios de papelerías y centros de copiado, de agosto a diciembre de 2026
 - **Se repiten:** atender el mostrador, cobrar y cortar caja, copias e impresiones, engargolar y enmicar, acomodar mercancía, avisar faltantes y limpiar.
 - **En algunos:** forrar libros, arreglos y manualidades, pedidos a proveedores.
 - **Casi nunca dicen:** quién va a enseñar, qué puede decidir la persona sola, cuándo hay más trabajo ni qué se puede aprender en el puesto. Son justo las partes del perfil que la teoría pide (Parker y Knight, 2024).
-- Algunos piden un rango de edad. La plantilla no debe incluirlo: la ley prohíbe rechazar por edad o género. [verificar artículo vigente de la Ley Federal del Trabajo]
+- Algunos piden un rango de edad. La plantilla no debe incluirlo: la Ley Federal del Trabajo prohíbe negarse a aceptar trabajadores por edad, género, estado civil y otros motivos (art. 133, fracc. I, texto vigente en el sitio de la Cámara de Diputados, consultado el 2026-12-11).
 
 ## Plantilla por corregir: ayudante de mostrador
 
