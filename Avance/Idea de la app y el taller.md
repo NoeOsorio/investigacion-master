@@ -48,3 +48,9 @@ Ideas de Noe sobre la solución, dictadas el 2026-12-11, y lo que Claude encontr
 - Guía de entrevista con las mismas preguntas y notas por candidato.
 - Comparación contra lo que el dueño dijo que necesitaba.
 - Fuera de esta versión: grabación, sueldos, trámites y comparación por región.
+
+## La idea central, en palabras de Noe (2026-12-11)
+
+Un manual que se vive: no se le da la respuesta al dueño, se le da la guía para que encuentre a la persona adecuada sin tanto esfuerzo. El taller y la app son dos formas de la misma guía.
+
+Frente a las plataformas que ya existen, que ordenan candidatos, esta empieza antes: en saber a quién se necesita. Hay que comprobarlo usándolas, no solo leyendo sus páginas.
