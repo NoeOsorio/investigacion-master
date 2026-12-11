@@ -6,6 +6,8 @@ Lo que falta, según los registros de `Avance/`. Las tareas con fecha están en 
 
 ## Decide Noe
 
+- Confirmar si ya se hicieron el foro del video (publicarlo, dos comentarios y réplicas) y la tarea de 20 referencias: en Linear siguen abiertos.
+- Si el taller agrega el paso de contarle al candidato lo difícil del puesto ([[capitano2024if]]).
 - Aprobar o cambiar la propuesta de contenido del taller y la app (ver [[2026-12-10]]).
 - Confirmar cuándo termina Prácticas de Campo II: en clase se dijo marzo el 4 de diciembre y mayo el 27 de noviembre.
 - Borrar los borradores marcados como "formato anterior, se puede borrar" en «Borradores por sección».
