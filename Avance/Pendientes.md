@@ -1,6 +1,6 @@
 ---
 tipo: avance
-actualizado: "2026-12-10"
+actualizado: "2026-12-11"
 ---
 Lo que falta, según los registros de `Avance/`. Las tareas con fecha están en Linear, proyecto «Contratación inteligente». Escrito por Claude; se actualiza en cada sesión.
 
@@ -11,6 +11,8 @@ Lo que falta, según los registros de `Avance/`. Las tareas con fecha están en 
 - Confirmar si ya se hicieron el foro del video (publicarlo, dos comentarios y réplicas) y la tarea de 20 referencias: en Linear siguen abiertos.
 - Si el taller agrega el paso de contarle al candidato lo difícil del puesto ([[capitano2024if]]).
 - Aprobar o cambiar la propuesta de contenido del taller y la app (ver [[2026-12-10]]).
+- Si los primeros días de la persona nueva entran como cierre del taller ([[Primeros días de la persona nueva]]).
+- Preguntar a la maestra si pide algo antes de platicar con dueños ([[Preguntas para dueños]]).
 - Confirmar cuándo termina Prácticas de Campo II: en clase se dijo marzo el 4 de diciembre y mayo el 27 de noviembre.
 - Borrar los borradores marcados como "formato anterior, se puede borrar" en «Borradores por sección».
 
@@ -26,6 +28,8 @@ Lo que falta, según los registros de `Avance/`. Las tareas con fecha están en 
 
 ## Siguiente trabajo
 
+- Conseguir y fichar las fuentes de los primeros días: Frögéli et al. (2023) es de acceso abierto; Liu et al. (2024) es de la APA y hay que revisar el uso con IA.
+- Agregar al diagnóstico el dato de la ENAPROCE 2018 (17.4 % de las microempresas).
 - Revisar si el documento maestro tiene las frases corregidas en «Avance completo, borrador 1» (ver [[2026-12-10]]).
 - Nota de fuente para la ENAPROCE 2018 (INEGI, 2019), que ya se cita.
 
