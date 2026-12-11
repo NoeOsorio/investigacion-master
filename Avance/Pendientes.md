@@ -6,7 +6,6 @@ Lo que falta, según los registros de `Avance/`. Escrito por Claude; se actualiz
 
 ## Decide Noe
 
-- Si el Word de la entrega 3.1 lleva portada e índice, como pide la consigna.
 - Aprobar la nueva redacción de la definición del constructo y el párrafo de antecedentes sobre [[mercadogarcia2026gestion]].
 - Confirmar que se adopta el diagnóstico teórico que propuso la maestra el 2026-12-04, en lugar del diagnóstico en dos tiempos (ver [[2026-12-10]]).
 - Confirmar cuándo termina Prácticas de Campo II: en clase se dijo marzo el 4 de diciembre y mayo el 27 de noviembre.
