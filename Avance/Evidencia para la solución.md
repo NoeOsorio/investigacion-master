@@ -49,3 +49,30 @@ Búsqueda propia de Claude, solo con resúmenes y extractos. El mismo día Noe p
 - **Cómo encuentra trabajo la gente:** 54.76 % por un familiar, amigo o conocido, con la ENOE 2019. Charles-Leija et al. (2021), https://doi.org/10.12804/revistas.urosario.edu.co/economia/a.10470
 - **Ley Federal del Trabajo**, artículos 24, 25 y 39-A a 39-C: condiciones por escrito con el servicio descrito con precisión, periodo de prueba de hasta 30 días y capacitación inicial de hasta tres meses, con salario y seguridad social. https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf
 - **Jóvenes Construyendo el Futuro:** aprendices en centros de trabajo. Los resultados sobre empleo son mixtos según el estudio. Falta comprobar reglas y vigencia.
+
+## Investigación independiente, solo México (2026-12-11)
+
+La hizo un agente que no vio esta lista ni la preferencia de Claude. Leyó secciones, resúmenes o extractos: las cifras se comprueban en el PDF antes de citarlas.
+
+**En qué coincide con la búsqueda anterior**
+- No hay un experimento mexicano ni latinoamericano sobre enseñar a contratar a dueños de mypes.
+- La app sola no engancha, el curso breve se olvida y el acompañamiento ayuda.
+- No hay un dato nacional de cuántas mypes no contratan por falta de dinero.
+
+**En qué corrige o no coincide**
+- **Puebla:** el índice de gestión de personal no cambió. Las empresas crecieron, pero no se puede decir que contraten mejor.
+- **Iniciativa personal en México:** la evidencia es contradictoria. El informe intermedio de Mujeres Moviendo México no halló efecto en la iniciativa; el final, sí.
+- **Teoría base:** propone el comportamiento planificado (Ajzen) para entender y mover la decisión del dueño, y la iniciativa personal solo como método de enseñanza.
+- **ENAPROCE 2018** sí pregunta por la dificultad de encontrar a la gente adecuada (17.4 % de las microempresas la pone entre sus tres problemas principales; 28.8 % de las pymes).
+
+**Fuentes nuevas que aporta**
+- Rojas Valdes et al. (2022), Oaxaca, https://doi.org/10.1093/oep/gpaa039: una intervención de esperanza subió 12 puntos los planes de contratar; el aumento real de empleo no resiste la corrección estadística.
+- Calderon et al. (2020), Zacatecas, https://doi.org/10.1086/701213: más ganancias, sin cambio en empleados.
+- Steinmetz et al. (2016), https://doi.org/10.1027/2151-2604/a000255: 123 intervenciones basadas en el comportamiento planificado, efecto medio de 0.50. Ajzen es coautor y los temas son otros.
+- Iacovone et al. (2022), Colombia, https://doi.org/10.1093/restud/rdab005: la consultoría en grupo mejoró la gestión tanto como la individual, a un tercio del costo.
+- Camarena Adame y Saavedra García (2018), 300 pymes de la Ciudad de México, https://www.redalyc.org/journal/631/63157547008/html/
+- Servicio Nacional de Empleo: publica vacantes y preselecciona gratis, https://empleo.gob.mx/vacantes-gratis
+
+**Cuidado:** el estudio de Culiacán aparece casi igual en dos revistas (2023 y 2024). No usarlo.
+
+**Su recomendación de formato:** taller presencial en grupo pequeño con una vacante real, acompañamiento hasta pasar los seis meses y app solo como apoyo. El borrador 1 dice taller en línea y diez semanas.
