@@ -87,3 +87,15 @@ views:
       - file.name
       - arbitraje
       - descartada
+  - type: table
+    name: Destacadas
+    filters:
+      and:
+        - tipo == "fuente"
+        - '!destacada.isEmpty()'
+    order:
+      - file.name
+      - destacada
+      - año
+      - leido
+      - pdf
