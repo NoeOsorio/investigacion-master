@@ -49,22 +49,9 @@ El dueño elige tarjetas, quita las que no van y agrega las suyas.
 
 Diez minutos, la misma para todos: atender un pedido con tres artículos, sacar una copia por ambos lados y dar el cambio. Se califica con lo que el dueño marcó como necesario desde el primer día.
 
-## Plática con el dueño, unos 30 minutos
+## Plática con el dueño
 
-**Antes:** explicar para qué es, pedir permiso por escrito y preguntar si se puede grabar. Las notas y el audio van solo en `Campo-privado/`. Aquí se escribe «Negocio A», sin nombre, ciudad ni parentesco.
-
-- Cuéntame de la última vez que contrataste a alguien. ¿Qué pasó desde que dijiste «necesito a alguien» hasta que empezó?
-- ¿Qué te hizo decidir que hacía falta?
-- ¿Cómo la encontraste? ¿Con cuántas personas hablaste?
-- ¿Qué le preguntaste? ¿Qué te convenció?
-- ¿Qué no le dijiste y después causó problemas?
-- Descríbeme un día normal en el mostrador, hora por hora. ¿Y el día más pesado del año?
-- ¿Qué tiene que saber desde el primer día? ¿Qué le enseñas tú?
-- ¿Qué te gustaría que resolviera sin preguntarte?
-- ¿Cómo decidiste cuánto pagarle? ¿Qué te preocupa de pagarle más o de darle seguro?
-- Si volvieras a contratar mañana, ¿qué harías distinto?
-
-Al final, mostrarle las tarjetas y pedirle que arme el puesto en voz alta. Lo valioso es dónde duda, qué tacha y qué agrega.
+Las preguntas están en [[Preguntas para dueños]] y sirven también para abarrotes y comida.
 
 ## Cuidado
 
