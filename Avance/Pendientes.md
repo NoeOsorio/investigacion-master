@@ -6,8 +6,7 @@ Lo que falta, según los registros de `Avance/`. Escrito por Claude; se actualiz
 
 ## Decide Noe
 
-- Aprobar la nueva redacción de la definición del constructo y el párrafo de antecedentes sobre [[mercadogarcia2026gestion]].
-- Confirmar que se adopta el diagnóstico teórico que propuso la maestra el 2026-12-04, en lugar del diagnóstico en dos tiempos (ver [[2026-12-10]]).
+- Aprobar o cambiar la propuesta de contenido del taller y la app (ver [[2026-12-10]]).
 - Confirmar cuándo termina Prácticas de Campo II: en clase se dijo marzo el 4 de diciembre y mayo el 27 de noviembre.
 - Borrar los borradores marcados como "formato anterior, se puede borrar" en «Borradores por sección».
 
