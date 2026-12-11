@@ -2,7 +2,7 @@
 tipo: avance
 actualizado: "2026-12-10"
 ---
-Lo que falta, según los registros de `Avance/`. Escrito por Claude; se actualiza en cada sesión.
+Lo que falta, según los registros de `Avance/`. Las tareas con fecha están en Linear, proyecto «Contratación inteligente». Escrito por Claude; se actualiza en cada sesión.
 
 ## Decide Noe
 
