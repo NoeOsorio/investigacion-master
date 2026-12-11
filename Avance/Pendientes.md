@@ -24,8 +24,10 @@ Lo que falta, según los registros de `Avance/`. Las tareas con fecha están en 
 
 ## Siguiente trabajo
 
+- Revisar si el documento maestro tiene las frases corregidas en «Avance completo, borrador 1» (ver [[2026-12-10]]).
+- Nota de fuente para la ENAPROCE 2018 (INEGI, 2019), que ya se cita.
+
 - Entrega 3.1: avance completo según la consigna (ver [[2026-12-10]]), con la propuesta y el cronograma de diez semanas dentro del método. Versión corregida el 2026-12-16.
-- Rehacer «Método y evaluación» según la clase del 4 de diciembre (ver [[2026-12-10]]).
 
 - Notas de fuente para Aragón Borja (2004), Reidl-Martínez (2013) y Hernández-Sampieri et al. (2014), que ya se citan en «Método y evaluación, borrador 1».
 - Citas de Hernández-Sampieri y Mendoza (2018) para el diseño, el muestreo y la validez de contenido: hacen falta las páginas, porque el libro está en ProQuest.

@@ -11,6 +11,7 @@ Antes de tocar Google Docs, carga la skill `anthropic-skills:google-workspace` y
 | Documento maestro (solo Noe, nunca escribir) | `199GjTM5qWseHm0qb-eyY_7h2NDukV1WseRq4ObcWDtY` |
 | «Marco teórico, borrador 1» | `15_6qEoqQRHuGau_4apwHWvZxqYm_P0W-nOb38TsxOSI` |
 | «Método y evaluación, borrador 1» | `1cUFzIiliNYGwsfvoJdseNj-vtXvLm4196AtuBgkBDsE` |
+| «Avance completo, borrador 1» | `1FxJ2MwGpDMmAq2K5z1HijzRhdMiiUKxJLWCd2IcBbi8` |
 | Ensayo en Essay Studio del marco teórico | `e1c46e3f-0064-4e11-8a45-ce01401c7e0d` |
 
 Si aparece un borrador o un ensayo nuevo, agrégalo a esta tabla.
@@ -40,6 +41,10 @@ Prepara las peticiones con un script a partir de un JSON con las secciones y las
 - Escribe un marcador de una línea (`[[T1]]`) donde va cada tabla e inserta las tablas con `docs_index.py new-table --at <endIndex - 1 del marcador>`, de la última a la primera en una sola petición.
 - Google no deja borrar el párrafo que queda justo antes de una tabla. Para quitar el marcador, borra desde el salto de línea del título de la tabla hasta el final del texto del marcador: el título se une al párrafo del marcador. Antes, pon `keepWithNext` en el párrafo del marcador.
 - Formato APA: con `updateTableCellStyle`, todos los bordes en 0 y luego 1 pt arriba y abajo del encabezado y abajo de la última fila. Interlineado sencillo dentro de la tabla. Ajusta el ancho de las columnas con `updateTableColumnProperties`.
+
+- Otra forma, sin marcador: escribe el título de la tabla y el párrafo que sigue (la nota o el texto) como un solo párrafo e inserta la tabla en el punto donde se unen. La tabla los separa y no queda ningún párrafo vacío.
+- La tabla hereda la sangría del párrafo: las columnas deben sumar 420 pt como máximo para no salirse del margen.
+- `pageBreakBefore` no se puede cambiar en un rango que incluya tablas.
 
 ## Comprobar
 
