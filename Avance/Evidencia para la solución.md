@@ -37,3 +37,15 @@ Búsqueda de fuentes para la solución, pedida por Noe el 2026-12-10: qué funci
 - Ninguno probó un taller de contratación para mypes. Ese es el espacio del proyecto.
 - Que las mypes no tengan dinero para pagar personal todavía no tiene dato. En los Censos 2024 el problema más común fue el alto costo de las materias primas (35.5 %), y la lista del cuestionario no incluye sueldos.
 - Chiavenato describe el proceso de selección, pero es un manual: no prueba resultados.
+
+## Enfoque en México (pedido de Noe, 2026-12-10)
+
+Búsqueda propia de Claude, solo con resúmenes y extractos. El mismo día Noe pidió una investigación independiente para evitar sesgo: se compara con esta lista cuando llegue, y hasta entonces no se elige teoría.
+
+- **Mujeres Moviendo México.** Capacitación de negocios más iniciativa personal, con experimento aleatorio en zonas urbanas de México. El informe del Banco Mundial reporta mejoras en ventas y utilidades: https://openknowledge.worldbank.org/server/api/core/bitstreams/a0869554-63b7-5fa2-8f9a-b895fd5159a4/content. Las cifras cambian entre documentos: hay que leerlo completo. Solo mujeres.
+- **Puebla**, Bruhn et al. (2018), y **taller por videollamada en México y Guatemala**, Davies et al. (2024): ya descritos en [[2026-12-10]] y arriba.
+- **Cómo contratan:** Culiacán, empresas industriales, *Brazilian Journal of Business* (2023) [verificar arbitraje]; Paraíso, Tabasco, 390 encuestas, donde 40.91 % de los trabajadores son familiares del dueño (RELAYN, 2024), https://doi.org/10.46990/iQuatro.2024.09.5.10.
+- **Modelo de contratación en micro y pequeñas empresas textiles de México**, Ortiz Lazcano y Macías Ponce (2022), *Caleidoscopio* (47): https://dialnet.unirioja.es/servlet/articulo?codigo=9882550
+- **Cómo encuentra trabajo la gente:** 54.76 % por un familiar, amigo o conocido, con la ENOE 2019. Charles-Leija et al. (2021), https://doi.org/10.12804/revistas.urosario.edu.co/economia/a.10470
+- **Ley Federal del Trabajo**, artículos 24, 25 y 39-A a 39-C: condiciones por escrito con el servicio descrito con precisión, periodo de prueba de hasta 30 días y capacitación inicial de hasta tres meses, con salario y seguridad social. https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf
+- **Jóvenes Construyendo el Futuro:** aprendices en centros de trabajo. Los resultados sobre empleo son mixtos según el estudio. Falta comprobar reglas y vigencia.
