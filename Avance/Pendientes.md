@@ -8,7 +8,7 @@ Lo que falta, según los registros de `Avance/`. Las tareas con fecha están en 
 
 - Elegir la teoría de la solución a partir de [[Evidencia para la solución]].
 - Si se aceptan estudios de hasta diez años para la solución.
-- Confirmar si ya se hicieron el foro del video (publicarlo, dos comentarios y réplicas) y la tarea de 20 referencias: en Linear siguen abiertos.
+- Confirmar si ya se hicieron los comentarios y réplicas del foro del video (NOE-527). El video y la tarea de 20 referencias ya están cerrados en Linear.
 - Si el taller agrega el paso de contarle al candidato lo difícil del puesto ([[capitano2024if]]).
 - Aprobar o cambiar la propuesta de contenido del taller y la app (ver [[2026-12-10]]).
 - Si los primeros días de la persona nueva entran como cierre del taller ([[Primeros días de la persona nueva]]).
