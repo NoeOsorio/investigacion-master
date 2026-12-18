@@ -20,6 +20,24 @@
         ],
         "createdAt": "2026-12-18T06:05:09.580Z",
         "reason": "Claude: h1 are 12pt APA headings in an academic paper, not hero headlines"
+      },
+      {
+        "rule": "oversized-h1",
+        "value": "*",
+        "files": [
+          "Campo-privado/tarea41/protocolo-v2.html"
+        ],
+        "createdAt": "2026-12-18T06:23:03.045Z",
+        "reason": "Academic APA paper, not a web page: h1 are 12pt centered section titles fixed by the UDLAP format rules in CLAUDE.md"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "Campo-privado/tarea41/protocolo-v2.html"
+        ],
+        "createdAt": "2026-12-18T06:23:03.073Z",
+        "reason": "APA tables use compact 1.15 leading by design; body text is 1.5 as Noe required"
       }
     ]
   }
