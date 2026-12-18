@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "Campo-privado/tarea41/protocolo-v1.html"
+        ],
+        "createdAt": "2026-12-18T06:05:09.550Z",
+        "reason": "Claude: APA table cells at 1.15 in an academic paper converted to Google Docs, not a web UI"
+      },
+      {
+        "rule": "oversized-h1",
+        "value": "*",
+        "files": [
+          "Campo-privado/tarea41/protocolo-v1.html"
+        ],
+        "createdAt": "2026-12-18T06:05:09.580Z",
+        "reason": "Claude: h1 are 12pt APA headings in an academic paper, not hero headlines"
+      }
+    ]
+  }
+}
