@@ -38,6 +38,15 @@
         ],
         "createdAt": "2026-12-18T06:23:03.073Z",
         "reason": "APA tables use compact 1.15 leading by design; body text is 1.5 as Noe required"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "Campo-privado/reenvio/2.2-v1.html"
+        ],
+        "createdAt": "2026-12-18T16:34:47.547Z",
+        "reason": "Claude: el único line-height del archivo es 1.5 en body (espacio y medio que pidió la maestra el 6 nov, clases.md); documento académico para Word/Docs"
       }
     ]
   }
