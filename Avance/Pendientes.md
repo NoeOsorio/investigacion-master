@@ -17,9 +17,10 @@ Lo que falta, según los registros de `Avance/`. Las tareas con fecha están en 
 
 ## Podcasts
 
-- Cuatro episodios nuevos sin escuchar en el cuaderno, uno por fuente: [[Por qué nadie dura en tu negocio]], [[La trampa de contratar por buena vibra]], [[Advertir un onboarding rudo retiene talento]] y [[Cuidar al personal da paz mental]]. La relación de título con fuente de Parker y Mercado García se dedujo y falta comprobarla.
+- Ocho episodios sin escuchar en el cuaderno. Los de diciembre 17 son [[Por qué nadie dura en tu negocio]] (Parker, comprobado), [[La trampa de contratar por buena vibra]], [[Advertir un onboarding rudo retiene talento]] y [[Cuidar al personal da paz mental]] (Mercado García, comprobado). Los del taller, del 26 de diciembre, son [[La trampa de contratar por corazonada]], [[Psicología supera a la contabilidad en negocios]], [[Cómo la esperanza genera empleos en Oaxaca]] y [[Por qué la consultoría grupal funciona mejor]].
 - Permiso de Noe para descargar el audio de [[Por qué no funciona capacitar pymes]] a la carpeta Podcasts de Drive.
-- Episodios para el taller con las lecturas de NOE-588: ninguna tiene PDF todavía. El plan y los derechos de cada una están en [[2026-12-26]].
+- Permiso de Noe para descargar a Drive los audios de los episodios del taller.
+- Dos lecturas de NOE-588 siguen sin episodio, porque falta su PDF: la app sola en Colombia, que Noe puede bajar a mano, y la de comportamiento planificado, que habría que buscar en la biblioteca. Ver [[2026-12-26]].
 
 ## Decide Noe
 
