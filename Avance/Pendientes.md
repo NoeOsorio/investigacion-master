@@ -1,13 +1,13 @@
 ---
 tipo: avance
-actualizado: "2026-12-17"
+actualizado: "2026-12-26"
 ---
 Lo que falta, según los registros de `Avance/`. Las tareas con fecha están en Linear, proyecto «Contratación inteligente». Escrito por Claude; se actualiza en cada sesión.
 
-## Hoy, 17 de diciembre
+## Práctica I
 
-- Escribir y subir la Tarea 4.1, Protocolo de intervención, antes de las 23:59 (NOE-587). La escribe Noe con «Tarea 4.1, guía para escribir», en «Borradores por sección». Ver [[2026-12-17]].
-- Las tareas 2.2 y 3.1 quedaron anuladas con cero por el reporte de originalidad. Falta preguntarle a la maestra qué se marcó en la 3.1.
+- La 4.1 está entregada y espera calificación (NOE-587).
+- Noe dio por reenviadas las tareas 2.2 y 3.1 (NOE-624, cerrado). Falta ver su nueva calificación y su reporte de originalidad.
 
 ## Cronograma de Primavera I 2027
 
@@ -19,6 +19,7 @@ Lo que falta, según los registros de `Avance/`. Las tareas con fecha están en 
 
 - Cuatro episodios nuevos sin escuchar en el cuaderno, uno por fuente: [[Por qué nadie dura en tu negocio]], [[La trampa de contratar por buena vibra]], [[Advertir un onboarding rudo retiene talento]] y [[Cuidar al personal da paz mental]]. La relación de título con fuente de Parker y Mercado García se dedujo y falta comprobarla.
 - Permiso de Noe para descargar el audio de [[Por qué no funciona capacitar pymes]] a la carpeta Podcasts de Drive.
+- Episodios para el taller con las lecturas de NOE-588: ninguna tiene PDF todavía. El plan y los derechos de cada una están en [[2026-12-26]].
 
 ## Decide Noe
 
